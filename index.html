@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vishnu E | Portfolio</title>
+    <meta name="description" content="Portfolio website for Vishnu E, an aspiring software developer." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav container">
+        <a href="#about" class="nav-brand">Vishnu E</a>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="editor-controls">
+          <button id="edit-btn" class="btn btn-secondary">Edit Site</button>
+        </div>
+      </nav>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Aspiring Software Developer</p>
+          <h1 id="hero-name">VISHNU E</h1>
+          <p id="hero-headline" class="hero-text"></p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="assets/resume.pdf" download>Download Resume</a>
+            <a class="btn btn-secondary" href="#contact">Let’s Connect</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <img src="assets/images/Blue HUD _ Interface.jpg" alt="Portrait of Vishnu E" />
+          <div class="card-details">
+            <h2>Contact</h2>
+            <ul>
+              <li id="contact-email"></li>
+              <li id="contact-phone"></li>
+              <li id="contact-linkedin"></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="about" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Profile</p>
+          <h2>About Me</h2>
+        </div>
+        <div id="summary" class="summary-card"></div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Skills</p>
+          <h2>Technologies I Work With</h2>
+        </div>
+        <div id="skills-list" class="skills-grid"></div>
+      </section>
+
+      <section id="experience" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Experience</p>
+          <h2>Professional Background</h2>
+        </div>
+        <div id="experience-list" class="card-list"></div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Projects</p>
+          <h2>Selected Work</h2>
+        </div>
+        <div id="projects-list" class="card-list"></div>
+      </section>
+
+      <section id="education" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Education</p>
+          <h2>Academic Qualifications</h2>
+        </div>
+        <div id="education-list" class="card-list"></div>
+      </section>
+
+      <section id="certifications" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Certifications</p>
+          <h2>Recognitions</h2>
+        </div>
+        <div id="certifications-list" class="chip-list"></div>
+      </section>
+    </main>
+
+    <footer id="contact" class="footer">
+      <div class="container footer-content">
+        <div>
+          <h2>Let’s build something meaningful</h2>
+          <p>Open to entry-level opportunities and collaborative projects.</p>
+        </div>
+        <a class="btn btn-primary" href="mailto:vishnuelavarasan2002@gmail.com">Email Me</a>
+      </div>
+    </footer>
+
+    <!-- Editor modal -->
+    <div id="editor-modal" class="editor-modal" aria-hidden="true">
+      <div class="editor-panel">
+        <div class="editor-header">
+          <h3>Edit site data (JSON)</h3>
+          <button id="editor-close" class="btn btn-secondary">Close</button>
+        </div>
+        <div class="editor-upload">
+          <label for="editor-upload-input">Upload Profile Image</label>
+          <input id="editor-upload-input" type="file" accept="image/*" />
+        </div>
+        <textarea id="editor-json" spellcheck="false"></textarea>
+        <div class="editor-actions">
+          <button id="editor-save" class="btn btn-primary">Save & Apply</button>
+          <button id="editor-export" class="btn btn-secondary">Export File</button>
+          <button id="editor-save-image" class="btn btn-secondary">Save Image to Disk</button>
+          <button id="editor-cancel" class="btn btn-secondary">Cancel</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
